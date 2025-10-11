@@ -55,7 +55,7 @@ jobs:
                   workflow: .github/workflows/ci-backend.yml
 
             - name: Check out
-              uses: actions/checkout@v4
+              uses: actions/checkout@v5
 
             - name: Build and cache Docker image in Depot
               uses: ./.github/actions/build-n-cache-image
@@ -81,7 +81,7 @@ jobs:
         runs-on: ubuntu-24.04
         steps:
             - name: Check out
-              uses: actions/checkout@v4
+              uses: actions/checkout@v5
               with:
                   fetch-depth: 0
 

@@ -23,7 +23,7 @@ jobs:
         steps:
             # For pull requests it's not necessary to check out the code, but we
             # also want this to run on master, so we need to check out
-            - uses: actions/checkout@v4
+            - uses: actions/checkout@v5
 
             - uses: dorny/paths-filter@4512585405083f25c027a35db413c2b3b9006d50 # v2
               id: filter
@@ -62,7 +62,7 @@ jobs:
         if: needs.changes.outputs.frontend == 'true'
         runs-on: depot-ubuntu-24.04
         steps:
-            - uses: actions/checkout@v4
+            - uses: actions/checkout@v5
 
             - name: Install pnpm
               uses: pnpm/action-setup@a7487c7e89a18df4991f7f222e4898a00d66ddda # v4
@@ -107,7 +107,7 @@ jobs:
         if: needs.changes.outputs.frontend == 'true'
         runs-on: depot-ubuntu-24.04
         steps:
-            - uses: actions/checkout@v4
+            - uses: actions/checkout@v5
             - name: Install pnpm
               uses: pnpm/action-setup@a7487c7e89a18df4991f7f222e4898a00d66ddda # v4
 
@@ -155,7 +155,7 @@ jobs:
         if: needs.changes.outputs.frontend == 'true'
         runs-on: depot-ubuntu-24.04-4
         steps:
-            - uses: actions/checkout@v4
+            - uses: actions/checkout@v5
 
             - name: Install pnpm
               uses: pnpm/action-setup@a7487c7e89a18df4991f7f222e4898a00d66ddda # v4
@@ -220,7 +220,7 @@ jobs:
                 chunk: [1, 2, 3]
 
         steps:
-            - uses: actions/checkout@v4
+            - uses: actions/checkout@v5
 
             - name: Remove ee
               if: matrix.segment == 'FOSS'
